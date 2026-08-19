@@ -1,0 +1,8 @@
+# RAG Demo 依赖
+# 本 demo 刻意只依赖 numpy，保证断网环境零额外安装即可运行。
+numpy>=1.24
+
+# ── 生产环境会用到（本 demo 未使用，仅作说明）──
+# jieba                     # 中文分词（demo 用字符 bigram 代替）
+# sentence-transformers     # 神经 embedding（demo 用 TF-IDF 余弦代替）
+# faiss-cpu                 # 向量检索索引（demo 数据量小，直接暴力计算）
