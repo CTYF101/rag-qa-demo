@@ -1,6 +1,13 @@
 # RAG Demo 依赖
-# 本 demo 刻意只依赖 numpy，保证断网环境零额外安装即可运行。
+# 核心链路刻意只依赖 numpy，保证断网环境零额外安装即可运行。
 numpy>=1.24
+
+# ── 进阶用法依赖（可选）──
+# 路 B（agent_demo.py）真调大模型用；核心 RAG 链路不需要
+httpx>=0.24
+# 路 A（rag_mcp_server.py）把检索做成 MCP Server 用。⚠️ 务必 1.x，2.x 改了 API
+# 安装：pip install "mcp<2"
+mcp<2
 
 # ── 生产环境会用到（本 demo 未使用，仅作说明）──
 # jieba                     # 中文分词（demo 用字符 bigram 代替）
